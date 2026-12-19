@@ -1,7 +1,7 @@
 <!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>수학의 지름길 소식</title>
 <style>body{margin:0;font-family:system-ui,'Malgun Gothic',sans-serif;background:#0f2a1d;color:#fff;padding:16px}h1{font-size:1.4rem;margin:8px 0}h2{font-size:1.1rem;margin:22px 0 8px;color:#FFD60A}a{display:block;color:#fff;text-decoration:none;background:rgba(255,255,255,.1);border-radius:12px;padding:14px;margin:8px 0;line-height:1.4}a.top{background:#FEE500;color:#191919;font-weight:800}.w{max-width:640px;margin:0 auto}</style></head><body><div class="w">
 <h1>📚 수학의 지름길 소식</h1><p id="msg">불러오는 중...</p><div id="box"></div>
-<h2>🎮 함께 해 보세요</h2><a href="https://waw0346.github.io/family-number-game/?from=news">🧠 가족 수학퍼즐 두뇌나무 게임 (무료)</a><a href="https://waw0346.github.io/common-math1-test/?src=news">📝 공통수학1 무료 진단 테스트</a></div>
+<h2>🎮 함께 해 보세요</h2><a href="https://waw0346.github.io/family-number-game/?from=news">🧠 가족 수학퍼즐 두뇌나무 게임 (무료)</a><a href="https://waw0346.github.io/common-math1-test/?src=news">📝 무료 진단 테스트</a></div>
 <script>
 var q=new URLSearchParams(location.search),go=q.get('go');
 fetch('news.json?t='+Date.now()).then(function(r){return r.json()}).then(function(d){
@@ -9,7 +9,7 @@ fetch('news.json?t='+Date.now()).then(function(r){return r.json()}).then(functio
  if(go==='youtube'&&d.youtube[0]){location.replace(d.youtube[0].url);return}
  document.getElementById('msg').textContent='';
  function sec(t,a,n){var h='<h2>'+t+'</h2>';a.slice(0,n).forEach(function(x,i){h+='<a class="'+(i?'':'top')+'" href="'+x.url+'">'+(i?'':'🆕 ')+x.title.replace(/</g,'&lt;')+'</a>'});return h}
- document.getElementById('box').innerHTML=sec('📝 블로그 최신 글',d.blog,5)+sec('▶ 유튜브 최신 영상',d.youtube,4);
+ document.getElementById('box').innerHTML=sec('📝 교육정보 최신 글',d.blog,5)+sec('▶ 교육 유튜브 최신 영상',d.youtube,4);
 }).catch(function(){
  var u=go==='youtube'?'https://www.youtube.com/channel/UCqln3yXeEkGujCRGghYI7eQ/videos':'https://blog.naver.com/wawoon1';
  if(go){location.replace(u)}else{document.getElementById('box').innerHTML='<a class="top" href="https://blog.naver.com/wawoon1">블로그 바로가기</a><a href="https://www.youtube.com/channel/UCqln3yXeEkGujCRGghYI7eQ">유튜브 바로가기</a>';document.getElementById('msg').textContent=''}
