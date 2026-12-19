@@ -1,0 +1,54 @@
+name: update-news
+on:
+  schedule:
+    - cron: '17 */3 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: build news.json
+        run: |
+          cat > u.mjs <<'EOF'
+          import fs from 'fs';
+          const unc=s=>s.replace(/<!\[CDATA\[|\]\]>/g,'').replace(/&amp;/g,'&').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&quot;/g,'"').replace(/&#39;/g,"'").trim();
+          const old=JSON.parse(fs.readFileSync('news.json','utf8'));
+          let blog=old.blog, youtube=old.youtube;
+          try{
+            const t=await (await fetch('https://rss.blog.naver.com/wawoon1.xml')).text();
+            const b=[...t.matchAll(/<item>([\s\S]*?)<\/item>/g)].slice(0,8).map(m=>({title:unc(m[1].match(/<title>([\s\S]*?)<\/title>/)[1]),url:unc(m[1].match(/<link>([\s\S]*?)<\/link>/)[1]).replace(/\?.*$/,''),date:(m[1].match(/<pubDate>(.*?)<\/pubDate>/)||[])[1]||''}));
+            if(b.length) blog=b;
+          }catch(e){console.log('blog fail',e.message)}
+          try{
+            const r=await fetch('https://www.youtube.com/feeds/videos.xml?channel_id=UCqln3yXeEkGujCRGghYI7eQ');
+            if(!r.ok) throw new Error('rss '+r.status);
+            const t=await r.text();
+            const y=[...t.matchAll(/<entry>[\s\S]*?<yt:videoId>(.*?)<\/yt:videoId>[\s\S]*?<title>(.*?)<\/title>/g)].slice(0,6).map(m=>({title:unc(m[2]),url:'https://www.youtube.com/watch?v='+m[1],id:m[1]}));
+            if(y.length) youtube=y;
+          }catch(e){
+            console.log('yt rss fail, scrape',e.message);
+            try{
+              const h=await (await fetch('https://www.youtube.com/channel/UCqln3yXeEkGujCRGghYI7eQ/videos',{headers:{'accept-language':'ko'}})).text();
+              const ids=[...new Set([...h.matchAll(/"videoId":"([\w-]{11})"/g)].map(m=>m[1]))].slice(0,6);
+              const y=[];
+              for(const id of ids){const o=await fetch('https://www.youtube.com/oembed?format=json&url=https://www.youtube.com/watch?v='+id);if(o.ok){const j=await o.json();y.push({title:j.title,url:'https://www.youtube.com/watch?v='+id,id});}}
+              if(y.length) youtube=y;
+            }catch(e2){console.log('yt scrape fail',e2.message)}
+          }
+          const out={updated:new Date().toISOString(),blog,youtube};
+          if(JSON.stringify(out.blog)!==JSON.stringify(old.blog)||JSON.stringify(out.youtube)!==JSON.stringify(old.youtube)) fs.writeFileSync('news.json',JSON.stringify(out,null,1));
+          EOF
+          node u.mjs
+          rm u.mjs
+      - name: commit
+        run: |
+          git config user.name "news-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add news.json
+          git diff --cached --quiet || (git commit -m "update news" && git push)
