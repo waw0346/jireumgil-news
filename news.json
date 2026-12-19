@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T06:43:24.694Z",
+ "updated": "2026-12-19T14:59:00.911Z",
  "blog": [
   {
    "title": "정자동 수학학원 | 분당·내정·서현·정자·백현·보평·신릉중 중3 기말 원주각·닮음·접선, 고등·수능 연결 정리",
@@ -44,6 +44,16 @@
  ],
  "youtube": [
   {
+   "title": "극한 lim | 고2 미적분Ⅰ, 도착이 아니라 다가가기일까? | 수학 기호 1분 사전 #shorts",
+   "url": "https://www.youtube.com/watch?v=KHxwjExZpFs",
+   "id": "KHxwjExZpFs"
+  },
+  {
+   "title": "절댓값 |x| · 중1 수학, 두 막대는 왜 원점까지 거리일까? | 수학 기호 1분 사전 #shorts",
+   "url": "https://www.youtube.com/watch?v=Q-JCkLslDyQ",
+   "id": "Q-JCkLslDyQ"
+  },
+  {
    "title": "루트 √ | 중3 수학, 제곱근 기호는 원래 알파벳 r이었을까? | 수학 기호 1분 사전 #shorts",
    "url": "https://www.youtube.com/watch?v=IIHQFHNjirA",
    "id": "IIHQFHNjirA"
@@ -62,16 +72,6 @@
    "title": "킬러 22번! 접할 때를 정확히 찾으세요｜보정고 2026학년도 2학년 2학기 기말 22번 #shorts",
    "url": "https://www.youtube.com/watch?v=EGfRyarrdyo",
    "id": "EGfRyarrdyo"
-  },
-  {
-   "title": "킬러 21번! 절댓값 적분은 거리로 보세요｜보정고 2026학년도 2학년 2학기 기말 21번 #shorts",
-   "url": "https://www.youtube.com/watch?v=S-TvbVdKt_g",
-   "id": "S-TvbVdKt_g"
-  },
-  {
-   "title": "로그 log | 고2 대수, 지수를 꺼내는 기호는 왜 생겼을까? | 수학 기호 1분 사전 #shorts",
-   "url": "https://www.youtube.com/watch?v=P5Et0Gws7P8",
-   "id": "P5Et0Gws7P8"
   }
  ]
 }
