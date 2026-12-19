@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T14:59:00.911Z",
+ "updated": "2026-12-19T19:06:47.413Z",
  "blog": [
   {
    "title": "정자동 수학학원 | 분당·내정·서현·정자·백현·보평·신릉중 중3 기말 원주각·닮음·접선, 고등·수능 연결 정리",
@@ -44,6 +44,21 @@
  ],
  "youtube": [
   {
+   "title": "PA=1, PB=3, PD=√7 넓이 1분 컷! | 올림피아드 수학의지름길 중급 46장 연습문제 풀이 #shorts",
+   "url": "https://www.youtube.com/watch?v=RHqRtRv5wPo",
+   "id": "RHqRtRv5wPo"
+  },
+  {
+   "title": "둘레가 2면 무조건 45°?! 90° 회전 합동 | 올림피아드 수학의지름길 중급 46장 연습문제 풀이 #shorts",
+   "url": "https://www.youtube.com/watch?v=AnrPsR3DZzI",
+   "id": "AnrPsR3DZzI"
+  },
+  {
+   "title": "60° 회전 한 방! 세 거리 합 최솟값 | 올림피아드 수학의지름길 중급 46장 기하 1분 컷 #shorts",
+   "url": "https://www.youtube.com/watch?v=3ID5KuKdgXM",
+   "id": "3ID5KuKdgXM"
+  },
+  {
    "title": "극한 lim | 고2 미적분Ⅰ, 도착이 아니라 다가가기일까? | 수학 기호 1분 사전 #shorts",
    "url": "https://www.youtube.com/watch?v=KHxwjExZpFs",
    "id": "KHxwjExZpFs"
@@ -57,21 +72,6 @@
    "title": "루트 √ | 중3 수학, 제곱근 기호는 원래 알파벳 r이었을까? | 수학 기호 1분 사전 #shorts",
    "url": "https://www.youtube.com/watch?v=IIHQFHNjirA",
    "id": "IIHQFHNjirA"
-  },
-  {
-   "title": "원주각 닮음 접선 | 중3 기말 도형, 왜 고등 내신·수능 서술까지 연결될까? | 지름길 1분 개념 #shorts",
-   "url": "https://www.youtube.com/watch?v=Ij8H_WTOAO8",
-   "id": "Ij8H_WTOAO8"
-  },
-  {
-   "title": "공통수학1 킬러 | 분당중앙·수내·낙생고 중간고사 3유형 어떻게 풀까? | 지름길 1분 개념 #shorts",
-   "url": "https://www.youtube.com/watch?v=297nN4NRcv8",
-   "id": "297nN4NRcv8"
-  },
-  {
-   "title": "킬러 22번! 접할 때를 정확히 찾으세요｜보정고 2026학년도 2학년 2학기 기말 22번 #shorts",
-   "url": "https://www.youtube.com/watch?v=EGfRyarrdyo",
-   "id": "EGfRyarrdyo"
   }
  ]
 }
