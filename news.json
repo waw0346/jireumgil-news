@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:21:04.676Z",
+ "updated": "2026-12-21T05:38:31.324Z",
  "blog": [
   {
    "title": "분당 정자동 겨울방학 수학특강 선택 기준 5가지: 개념·진도와 논리 직관화 속도감으로 통합수능형 심화 완성하기",
@@ -44,6 +44,11 @@
  ],
  "youtube": [
   {
+   "title": "통합수능 심화 | 분당 예비고1·고2, 개념·진도와 직관 속도감을 겨울 4주에 잡는 법? | 지름길 1분 개념 #shorts",
+   "url": "https://www.youtube.com/watch?v=YuMAhV8Gqqk",
+   "id": "YuMAhV8Gqqk"
+  },
+  {
    "title": "PA=1, PB=3, PD=√7 넓이 1분 컷! | 올림피아드 수학의지름길 중급 46장 연습문제 풀이 #shorts",
    "url": "https://www.youtube.com/watch?v=RHqRtRv5wPo",
    "id": "RHqRtRv5wPo"
@@ -67,11 +72,6 @@
    "title": "절댓값 |x| · 중1 수학, 두 막대는 왜 원점까지 거리일까? | 수학 기호 1분 사전 #shorts",
    "url": "https://www.youtube.com/watch?v=Q-JCkLslDyQ",
    "id": "Q-JCkLslDyQ"
-  },
-  {
-   "title": "루트 √ | 중3 수학, 제곱근 기호는 원래 알파벳 r이었을까? | 수학 기호 1분 사전 #shorts",
-   "url": "https://www.youtube.com/watch?v=IIHQFHNjirA",
-   "id": "IIHQFHNjirA"
   }
  ]
 }
