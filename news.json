@@ -1,6 +1,11 @@
 {
- "updated": "2026-12-24T10:19:34.771Z",
+ "updated": "2026-12-24T18:43:34.306Z",
  "blog": [
+  {
+   "title": "성남외고 2027학년도 합격 축하합니다! 판교 보평중 이** 학생",
+   "url": "https://blog.naver.com/wawoon1/224529901583",
+   "date": "Thu, 24 Dec 2026 23:47:08 +0900"
+  },
   {
    "title": "분당 정자동 겨울방학 수학특강 선택 기준 5가지: 개념·진도와 논리 직관화 속도감으로 통합수능형 심화 완성하기",
    "url": "https://blog.naver.com/wawoon1/224524446985",
@@ -35,14 +40,14 @@
    "title": "표본분산 왜 n-1로 나눌까? 불편추정량·자유도 완벽 정리",
    "url": "https://blog.naver.com/wawoon1/224516430795",
    "date": "Tue, 15 Dec 2026 08:00:00 +0900"
-  },
-  {
-   "title": "중학생 수학 선행 어디까지, 학년별 기준 정리",
-   "url": "https://blog.naver.com/wawoon1/224513984144",
-   "date": "Sun, 13 Dec 2026 18:00:00 +0900"
   }
  ],
  "youtube": [
+  {
+   "title": "피타고라스 정리, 외우면 반쪽! 사실은 넓이 이야기 #shorts",
+   "url": "https://www.youtube.com/watch?v=oscpN0bxMHQ",
+   "id": "oscpN0bxMHQ"
+  },
   {
    "title": "근의 공식, 외우면 손해! 칠판에서 직접 만들기 #shorts",
    "url": "https://www.youtube.com/watch?v=nm_NS4Wcz2E",
@@ -67,11 +72,6 @@
    "title": "둘레가 2면 무조건 45°?! 90° 회전 합동 | 올림피아드 수학의지름길 중급 46장 연습문제 풀이 #shorts",
    "url": "https://www.youtube.com/watch?v=AnrPsR3DZzI",
    "id": "AnrPsR3DZzI"
-  },
-  {
-   "title": "60° 회전 한 방! 세 거리 합 최솟값 | 올림피아드 수학의지름길 중급 46장 기하 1분 컷 #shorts",
-   "url": "https://www.youtube.com/watch?v=3ID5KuKdgXM",
-   "id": "3ID5KuKdgXM"
   }
  ]
 }
