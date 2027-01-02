@@ -1,6 +1,11 @@
 {
- "updated": "2027-01-01T17:23:20.066Z",
+ "updated": "2027-01-02T06:08:47.077Z",
  "blog": [
+  {
+   "title": "분당 정자동 예비 고2 대수 | 겨울방학 8시간 집중·몰입수학 특강",
+   "url": "https://blog.naver.com/wawoon1/224539853676",
+   "date": "Sat, 02 Jan 2027 09:00:00 +0900"
+  },
   {
    "title": "2027년 새해 복 많이 받으세요! | 분당 정자동 수학의지름길학원",
    "url": "https://blog.naver.com/wawoon1/224539115421",
@@ -35,11 +40,6 @@
    "title": "정자동 수학학원 | 분당·내정·서현·정자·백현·보평·신릉중 중3 기말 원주각·닮음·접선, 고등·수능 연결 정리",
    "url": "https://blog.naver.com/wawoon1/224521353932",
    "date": "Fri, 18 Dec 2026 10:51:53 +0900"
-  },
-  {
-   "title": "연말·주말, 온 가족이 함께 키우는 두뇌 성장 나무  가족 수학퍼즐 두뇌나무 게임 (무료)",
-   "url": "https://blog.naver.com/wawoon1/224520580911",
-   "date": "Thu, 17 Dec 2026 18:35:43 +0900"
   }
  ],
  "youtube": [
@@ -54,24 +54,19 @@
    "id": "lJ5RckOZwmw"
   },
   {
-   "title": "피타고라스 정리, 외우면 반쪽! 사실은 넓이 이야기 #shorts",
-   "url": "https://www.youtube.com/watch?v=oscpN0bxMHQ",
-   "id": "oscpN0bxMHQ"
+   "title": "표본분산 왜 n-1로 나눌까? | 불편추정량 · 자유도 · 4단계 수식 증명 (확률과 통계 3분 칠판강의)",
+   "url": "https://www.youtube.com/watch?v=9ZPro9mwRqc",
+   "id": "9ZPro9mwRqc"
   },
   {
-   "title": "근의 공식, 외우면 손해! 칠판에서 직접 만들기 #shorts",
-   "url": "https://www.youtube.com/watch?v=nm_NS4Wcz2E",
-   "id": "nm_NS4Wcz2E"
+   "title": "당신의 미래는 오늘 하루의 시작에서부터 🎯 멘탈 관리 · 활기찬 하루 시작 클래식 BGM | 수학의지름길BGM",
+   "url": "https://www.youtube.com/watch?v=3IJkl7NzDAo",
+   "id": "3IJkl7NzDAo"
   },
   {
-   "title": "외고·문과생, 2028 통합수능 수학이 오히려 기회인 이유 | 지름길 1분 개념 #shorts",
-   "url": "https://www.youtube.com/watch?v=NB75qQ8tl3Y",
-   "id": "NB75qQ8tl3Y"
-  },
-  {
-   "title": "통합수능 심화 | 분당 예비고1·고2, 개념·진도와 직관 속도감을 겨울 4주에 잡는 법? | 지름길 1분 개념 #shorts",
-   "url": "https://www.youtube.com/watch?v=YuMAhV8Gqqk",
-   "id": "YuMAhV8Gqqk"
+   "title": "고요한 밤 캐롤 BGM 🌙 한 해 감사 인사와 가족의 건강을 담아 | 수학의 지름길",
+   "url": "https://www.youtube.com/watch?v=89WHUYpUZB4",
+   "id": "89WHUYpUZB4"
   }
  ]
 }
